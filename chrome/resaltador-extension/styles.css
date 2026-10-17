@@ -1,0 +1,7 @@
+mark.mi-resaltado {
+  background-color: #ffeb3b; /* Color amarillo brillante */
+  color: #000000;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-weight: bold;
+}
