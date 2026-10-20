@@ -1,4 +1,4 @@
-const PALABRAS_CLAVE = ["segundo remate", "tercer remate", "primer remate"];
+const PALABRAS_CLAVE = ["segundo remate", "tercer remate", "primer remate", "JUZGADO DE COBRO DE HEREDIA"];
 
 function resaltarTexto(nodoBase = document.body) {
   if (!PALABRAS_CLAVE.length || !nodoBase) return;
